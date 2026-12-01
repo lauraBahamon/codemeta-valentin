@@ -3,10 +3,7 @@
         "@context": "https://w3id.org/codemeta/3.0",
         "name": "Final_Version_V2",
         "@type": "SoftwareSourceCode",
-        "applicationCategory": [
-            "Engineering Sciences / Computer Science",
-            "Natural Sciences / Condensed Matter Physics"
-        ],
+        "applicationCategory": "Natural Sciences / Condensed Matter Physics",
         "contributor": [          
             {
                 "@id": "https://orcid.org/0000-0001-6390-6457",
