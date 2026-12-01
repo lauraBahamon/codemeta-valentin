@@ -1,0 +1,58 @@
+
+    {
+        "@context": "https://w3id.org/codemeta/3.0",
+        "name": "Final_Version_V2",
+        "@type": "SoftwareSourceCode",
+        "applicationCategory": [
+            "Engineering Sciences / Computer Science",
+            "Natural Sciences / Condensed Matter Physics"
+        ],
+        "contributor": [          
+            {
+                "@id": "https://orcid.org/0000-0001-6390-6457",
+                "@type": "Person",
+                "familyName": "Santos",
+                "givenName": "Gladmir",
+                "affiliation": {
+                    "@id": "https://ror.org/030b05n70",
+                    "@type": "Organization",
+                    "name": "123 Certification (Canada)"
+                }
+            },
+            {
+                "@type": "Role",
+                "contributor": "https://orcid.org/0000-0001-6390-6457",
+                "roleName": "Role"
+            },          
+            {
+                "@type": "Person",
+                "familyName": "Four",
+                "givenName": "Five",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Affected Affiliation"
+                }
+            },          
+            {
+                "@type": "Organization",
+                "name": "E-Name"
+            }
+        ],
+        "license": [
+            "https://spdx.org/licenses/AGPL-3.0-only",
+            "https://spdx.org/licenses/Apache-2.0",
+            "Another License"
+        ],
+        "identifier": [
+            {
+                "@type": "PropertyValue",
+                "propertyID": "doi",
+                "value":  "DOI-Value"
+            }, 
+            {
+                "@type": "PropertyValue",
+                "propertyID": "url",
+                "value":  "URL-Value"
+            }
+        ]
+    }
